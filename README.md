@@ -1,4 +1,4 @@
-# The Racing API (the-racing-api)
+# The Racing API
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,76 +66,266 @@
 
 High performance API for horse racing statistical modelling, application development and web content. Complete coverage of UK, Irish and Hong Kong horse racing with real-time data updates every 3 minutes.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/the-racing-api/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/the-racing-api/refs/heads/main/apis.yml)
+**Areas:** Horse Racing · Sports · Statistics · Betting · Analytics
 
-## Scope
+## The Racing API on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for The Racing API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/the-racing-api/](https://apis.io/providers/the-racing-api/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (14)
 
-- Horse Racing
-- Sports
-- Statistics
-- Betting
-- Analytics
+- [The Racing API Australia API](https://apis.io/apis/the-racing-api/the-racing-api-australia-api/) — The Australia API from The Racing API — 3 operation(s) for australia.
+- [The Racing API Courses API](https://apis.io/apis/the-racing-api/the-racing-api-courses-api/) — The Courses API from The Racing API — 2 operation(s) for courses.
+- [The Racing API Dams API](https://apis.io/apis/the-racing-api/the-racing-api-dams-api/) — The Dams API from The Racing API — 4 operation(s) for dams.
+- [The Racing API Damsires API](https://apis.io/apis/the-racing-api/the-racing-api-damsires-api/) — The Damsires API from The Racing API — 4 operation(s) for damsires.
+- [The Racing API Horses API](https://apis.io/apis/the-racing-api/the-racing-api-horses-api/) — The Horses API from The Racing API — 5 operation(s) for horses.
+- [The Racing API Jockeys API](https://apis.io/apis/the-racing-api/the-racing-api-jockeys-api/) — The Jockeys API from The Racing API — 6 operation(s) for jockeys.
+- [The Racing API North America API](https://apis.io/apis/the-racing-api/the-racing-api-north-america-api/) — The North America API from The Racing API — 3 operation(s) for north america.
+- [The Racing API Odds API](https://apis.io/apis/the-racing-api/the-racing-api-odds-api/) — The Odds API from The Racing API — 1 operation(s) for odds.
+- [The Racing API Owners API](https://apis.io/apis/the-racing-api/the-racing-api-owners-api/) — The Owners API from The Racing API — 6 operation(s) for owners.
+- [The Racing API Pro Plan API](https://apis.io/apis/the-racing-api/the-racing-api-pro-plan-api/) — The Pro Plan API from The Racing API — 46 operation(s) for pro plan.
+- [The Racing API Racecards API](https://apis.io/apis/the-racing-api/the-racing-api-racecards-api/) — The Racecards API from The Racing API — 8 operation(s) for racecards.
+- [The Racing API Results API](https://apis.io/apis/the-racing-api/the-racing-api-results-api/) — The Results API from The Racing API — 4 operation(s) for results.
+- [The Racing API Sires API](https://apis.io/apis/the-racing-api/the-racing-api-sires-api/) — The Sires API from The Racing API — 4 operation(s) for sires.
+- [The Racing API Trainers API](https://apis.io/apis/the-racing-api/the-racing-api-trainers-api/) — The Trainers API from The Racing API — 7 operation(s) for trainers.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-02-06
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### MCP servers (1)
 
-### The Racing API
+Model Context Protocol servers that expose the API to agents.
 
-High performance API for horse racing statistical modelling, application development and web content. Complete coverage of UK, Irish and Hong Kong horse racing. Access racecards, results, horse form, jockey and trainer statistics, and real-time analysis endpoints with 58 endpoints across courses, racecards, results, horses, jockeys, trainers, owners, sires, dams, damsires, odds, and North America/Australia add-on coverage.
+- [the-racing-api](https://apis.io/servers/the-racing-api/the-racing-api/)
 
-- **Human URL:** [https://www.theracingapi.com/](https://www.theracingapi.com/)
-- **Base URL:** `https://api.theracingapi.com`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Horse Racing
-- Sports
-- Statistics
-- Racecards
-- Results
-- Analytics
+- [The Racing Api Agentic Access](https://apis.io/agentic-access/the-racing-api/the-racing-api-agentic-access/)
 
-#### Properties
+#### JSON Schema (122)
 
-- [Documentation](https://api.theracingapi.com/documentation)
-- [OpenAPI](openapi/the-racing-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/the-racing-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/the-racing-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
+
+- [app__models__aus_meets__Meet](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__aus_meets__-meet/)
+- [app__models__aus_meets__Meets](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__aus_meets__-meets/)
+- [app__models__aus_races__Race](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__aus_races__-race/)
+- [app__models__aus_races__Runner](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__aus_races__-runner/)
+- [app__models__aus_races__RunnerOdds](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__aus_races__-runner-odds/)
+- [app__models__courses__Course](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__courses__-course/)
+- [app__models__dams__Class](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__dams__-class/)
+- [app__models__dams__Distance](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__dams__-distance/)
+- [app__models__damsires__Class](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__damsires__-class/)
+- [app__models__damsires__Distance](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__damsires__-distance/)
+- [app__models__jockeys__Course](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__jockeys__-course/)
+- [app__models__jockeys__Distance](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__jockeys__-distance/)
+- [app__models__jockeys__Jockey](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__jockeys__-jockey/)
+- [app__models__jockeys__Owner](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__jockeys__-owner/)
+- [app__models__jockeys__Trainer](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__jockeys__-trainer/)
+- [app__models__na_entries__Jockey](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_entries__-jockey/)
+- [app__models__na_entries__Race](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_entries__-race/)
+- [app__models__na_entries__Runner](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_entries__-runner/)
+- [app__models__na_entries__Trainer](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_entries__-trainer/)
+- [app__models__na_entries__Weather](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_entries__-weather/)
+- [app__models__na_meets__Meet](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_meets__-meet/)
+- [app__models__na_meets__Meets](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_meets__-meets/)
+- [app__models__na_results__Race](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_results__-race/)
+- [app__models__na_results__Runner](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_results__-runner/)
+- [app__models__na_results__Weather](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_results__-weather/)
+- …and 97 more published on APIs.io
+
+#### JSON Structure (122)
+
+Data models expressed in JSON Structure.
+
+- [The Racing Api App__Models__Aus_Meets__ Meet Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_meets__-meet-structure/)
+- [The Racing Api App__Models__Aus_Meets__ Meets Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_meets__-meets-structure/)
+- [The Racing Api App__Models__Aus_Races__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-race-structure/)
+- [The Racing Api App__Models__Aus_Races__ Runner Odds Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-runner-odds-structure/)
+- [The Racing Api App__Models__Aus_Races__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-runner-structure/)
+- [The Racing Api App__Models__Courses__ Course Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__courses__-course-structure/)
+- [The Racing Api App__Models__Dams__ Class Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__dams__-class-structure/)
+- [The Racing Api App__Models__Dams__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__dams__-distance-structure/)
+- [The Racing Api App__Models__Damsires__ Class Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__damsires__-class-structure/)
+- [The Racing Api App__Models__Damsires__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__damsires__-distance-structure/)
+- [The Racing Api App__Models__Jockeys__ Course Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-course-structure/)
+- [The Racing Api App__Models__Jockeys__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-distance-structure/)
+- [The Racing Api App__Models__Jockeys__ Jockey Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-jockey-structure/)
+- [The Racing Api App__Models__Jockeys__ Owner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-owner-structure/)
+- [The Racing Api App__Models__Jockeys__ Trainer Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-trainer-structure/)
+- [The Racing Api App__Models__Na_Entries__ Jockey Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-jockey-structure/)
+- [The Racing Api App__Models__Na_Entries__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-race-structure/)
+- [The Racing Api App__Models__Na_Entries__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-runner-structure/)
+- [The Racing Api App__Models__Na_Entries__ Trainer Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-trainer-structure/)
+- [The Racing Api App__Models__Na_Entries__ Weather Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-weather-structure/)
+- [The Racing Api App__Models__Na_Meets__ Meet Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_meets__-meet-structure/)
+- [The Racing Api App__Models__Na_Meets__ Meets Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_meets__-meets-structure/)
+- [The Racing Api App__Models__Na_Results__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-race-structure/)
+- [The Racing Api App__Models__Na_Results__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-runner-structure/)
+- [The Racing Api App__Models__Na_Results__ Weather Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-weather-structure/)
+- …and 97 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [The Racing Api Context](https://apis.io/jsonld/the-racing-api/the-racing-api-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [The Racing Api Vocabulary](https://apis.io/vocabularies/the-racing-api/the-racing-api-vocabulary/)
+
+#### Examples (122)
+
+Example requests and responses.
+
+- [The Racing Api App__Models__Aus_Meets__ Meet Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_meets__-meet-example/)
+- [The Racing Api App__Models__Aus_Meets__ Meets Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_meets__-meets-example/)
+- [The Racing Api App__Models__Aus_Races__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-race-example/)
+- [The Racing Api App__Models__Aus_Races__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-runner-example/)
+- [The Racing Api App__Models__Aus_Races__ Runner Odds Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-runner-odds-example/)
+- [The Racing Api App__Models__Courses__ Course Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__courses__-course-example/)
+- [The Racing Api App__Models__Dams__ Class Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__dams__-class-example/)
+- [The Racing Api App__Models__Dams__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__dams__-distance-example/)
+- [The Racing Api App__Models__Damsires__ Class Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__damsires__-class-example/)
+- [The Racing Api App__Models__Damsires__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__damsires__-distance-example/)
+- [The Racing Api App__Models__Jockeys__ Course Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-course-example/)
+- [The Racing Api App__Models__Jockeys__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-distance-example/)
+- [The Racing Api App__Models__Jockeys__ Jockey Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-jockey-example/)
+- [The Racing Api App__Models__Jockeys__ Owner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-owner-example/)
+- [The Racing Api App__Models__Jockeys__ Trainer Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-trainer-example/)
+- [The Racing Api App__Models__Na_Entries__ Jockey Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-jockey-example/)
+- [The Racing Api App__Models__Na_Entries__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-race-example/)
+- [The Racing Api App__Models__Na_Entries__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-runner-example/)
+- [The Racing Api App__Models__Na_Entries__ Trainer Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-trainer-example/)
+- [The Racing Api App__Models__Na_Entries__ Weather Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-weather-example/)
+- [The Racing Api App__Models__Na_Meets__ Meet Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_meets__-meet-example/)
+- [The Racing Api App__Models__Na_Meets__ Meets Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_meets__-meets-example/)
+- [The Racing Api App__Models__Na_Results__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-race-example/)
+- [The Racing Api App__Models__Na_Results__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-runner-example/)
+- [The Racing Api App__Models__Na_Results__ Weather Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-weather-example/)
+- …and 97 more published on APIs.io
+
+#### Collections (18)
+
+Postman and Open Collection request collections.
+
+- [The Racing API](https://apis.io/collections/the-racing-api/open-the-racing-api/)
+- [The Racing Australia API](https://apis.io/collections/the-racing-api/open-the-racing-api-australia-api/)
+- [The Racing Australia Basic Plan API](https://apis.io/collections/the-racing-api/open-the-racing-api-basic-plan-api/)
+- [The Racing Australia Courses API](https://apis.io/collections/the-racing-api/open-the-racing-api-courses-api/)
+- [The Racing Australia Dams API](https://apis.io/collections/the-racing-api/open-the-racing-api-dams-api/)
+- [The Racing Australia Damsires API](https://apis.io/collections/the-racing-api/open-the-racing-api-damsires-api/)
+- [The Racing Australia Free Plan API](https://apis.io/collections/the-racing-api/open-the-racing-api-free-plan-api/)
+- [The Racing Australia Horses API](https://apis.io/collections/the-racing-api/open-the-racing-api-horses-api/)
+- [The Racing Australia Jockeys API](https://apis.io/collections/the-racing-api/open-the-racing-api-jockeys-api/)
+- [The Racing Australia North America API](https://apis.io/collections/the-racing-api/open-the-racing-api-north-america-api/)
+- [The Racing Australia Odds API](https://apis.io/collections/the-racing-api/open-the-racing-api-odds-api/)
+- [The Racing Australia Owners API](https://apis.io/collections/the-racing-api/open-the-racing-api-owners-api/)
+- [The Racing Australia Pro Plan API](https://apis.io/collections/the-racing-api/open-the-racing-api-pro-plan-api/)
+- [The Racing Australia Racecards API](https://apis.io/collections/the-racing-api/open-the-racing-api-racecards-api/)
+- [The Racing Australia Results API](https://apis.io/collections/the-racing-api/open-the-racing-api-results-api/)
+- [The Racing Australia Sires API](https://apis.io/collections/the-racing-api/open-the-racing-api-sires-api/)
+- [The Racing Australia Standard Plan API](https://apis.io/collections/the-racing-api/open-the-racing-api-standard-plan-api/)
+- [The Racing Australia Trainers API](https://apis.io/collections/the-racing-api/open-the-racing-api-trainers-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [The Racing API — jsonschema rules](https://apis.io/rules/the-racing-api/the-racing-api-jsonschema-spectral-rules/)
+- [The Racing API API Rules](https://apis.io/rules/the-racing-api/the-racing-api-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [The Racing Api Authentication](https://apis.io/security/the-racing-api/the-racing-api-authentication/)
+- [The Racing Api Domain Security](https://apis.io/security/the-racing-api/the-racing-api-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [The Racing Api Plans Pricing](https://apis.io/plans/the-racing-api/the-racing-api-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [The Racing Api Rate Limits](https://apis.io/rate-limits/the-racing-api/the-racing-api-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [The Racing Api Finops](https://apis.io/finops/the-racing-api/the-racing-api-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.theracingapi.com/)
-- [Authentication](https://www.theracingapi.com/dashboard)
-- [JSON Schema](json-schema/the-racing-api-racecard-summary-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/the-racing-api-racecard-summary-structure.json)
-- [JSON-LD](json-ld/the-racing-api-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-## Common Properties
-
-- [GitHub Organization](https://github.com/theracingapi)
-- [LinkedIn](https://www.linkedin.com/company/the-racing-api)
-- [Website](https://www.theracingapi.com/)
 - [Documentation](https://api.theracingapi.com/documentation)
-- [Sign Up](https://www.theracingapi.com/register)
-- [Dashboard](https://www.theracingapi.com/dashboard)
-- [Spectral Rules](rules/the-racing-api-spectral-rules.yml)
-- [Vocabulary](vocabulary/the-racing-api-vocabulary.yml)
-- [Rate Limits](https://api.theracingapi.com/documentation)
-- [Authentication](https://api.theracingapi.com/documentation)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
-- [Terms of Service](https://www.theracingapi.com/)
 - [Pricing](https://www.theracingapi.com/)
+- [Terms of service](https://www.theracingapi.com/)
+- [GitHub](https://github.com/theracingapi)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 40.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 64.4 |
+| Contract governance | 27.3 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 39.5 |
+
+**Agent readiness 43.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/the-racing-api/](https://apis.io/providers/the-racing-api/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for The Racing API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/the-racing-api/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
