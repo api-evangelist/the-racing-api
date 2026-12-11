@@ -103,12 +103,15 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [The Racing Api Agentic Access](https://apis.io/agentic-access/the-racing-api/the-racing-api-agentic-access/)
+- [The Racing API Agentic Access](https://apis.io/agentic-access/the-racing-api/the-racing-api-agentic-access/)
 
-#### JSON Schema (122)
+#### JSON Schema (125)
 
 The data models the API reads and writes.
 
+- [Meets](https://apis.io/schemas/the-racing-api/the-racing-api-app-models-aus-meets-meets/)
+- [Race](https://apis.io/schemas/the-racing-api/the-racing-api-app-models-aus-races-race/)
+- [Meets](https://apis.io/schemas/the-racing-api/the-racing-api-app-models-na-meets-meets/)
 - [app__models__aus_meets__Meet](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__aus_meets__-meet/)
 - [app__models__aus_meets__Meets](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__aus_meets__-meets/)
 - [app__models__aus_races__Race](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__aus_races__-race/)
@@ -131,40 +134,37 @@ The data models the API reads and writes.
 - [app__models__na_entries__Weather](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_entries__-weather/)
 - [app__models__na_meets__Meet](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_meets__-meet/)
 - [app__models__na_meets__Meets](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_meets__-meets/)
-- [app__models__na_results__Race](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_results__-race/)
-- [app__models__na_results__Runner](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_results__-runner/)
-- [app__models__na_results__Weather](https://apis.io/schemas/the-racing-api/the-racing-api-app__models__na_results__-weather/)
-- …and 97 more published on APIs.io
+- …and 100 more published on APIs.io
 
 #### JSON Structure (122)
 
 Data models expressed in JSON Structure.
 
-- [The Racing Api App__Models__Aus_Meets__ Meet Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_meets__-meet-structure/)
-- [The Racing Api App__Models__Aus_Meets__ Meets Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_meets__-meets-structure/)
-- [The Racing Api App__Models__Aus_Races__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-race-structure/)
-- [The Racing Api App__Models__Aus_Races__ Runner Odds Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-runner-odds-structure/)
-- [The Racing Api App__Models__Aus_Races__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-runner-structure/)
-- [The Racing Api App__Models__Courses__ Course Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__courses__-course-structure/)
-- [The Racing Api App__Models__Dams__ Class Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__dams__-class-structure/)
-- [The Racing Api App__Models__Dams__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__dams__-distance-structure/)
-- [The Racing Api App__Models__Damsires__ Class Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__damsires__-class-structure/)
-- [The Racing Api App__Models__Damsires__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__damsires__-distance-structure/)
-- [The Racing Api App__Models__Jockeys__ Course Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-course-structure/)
-- [The Racing Api App__Models__Jockeys__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-distance-structure/)
-- [The Racing Api App__Models__Jockeys__ Jockey Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-jockey-structure/)
-- [The Racing Api App__Models__Jockeys__ Owner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-owner-structure/)
-- [The Racing Api App__Models__Jockeys__ Trainer Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-trainer-structure/)
-- [The Racing Api App__Models__Na_Entries__ Jockey Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-jockey-structure/)
-- [The Racing Api App__Models__Na_Entries__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-race-structure/)
-- [The Racing Api App__Models__Na_Entries__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-runner-structure/)
-- [The Racing Api App__Models__Na_Entries__ Trainer Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-trainer-structure/)
-- [The Racing Api App__Models__Na_Entries__ Weather Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-weather-structure/)
-- [The Racing Api App__Models__Na_Meets__ Meet Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_meets__-meet-structure/)
-- [The Racing Api App__Models__Na_Meets__ Meets Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_meets__-meets-structure/)
-- [The Racing Api App__Models__Na_Results__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-race-structure/)
-- [The Racing Api App__Models__Na_Results__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-runner-structure/)
-- [The Racing Api App__Models__Na_Results__ Weather Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-weather-structure/)
+- [The Racing API App__Models__Aus_Meets__ Meet Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_meets__-meet-structure/)
+- [The Racing API App__Models__Aus_Meets__ Meets Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_meets__-meets-structure/)
+- [The Racing API App__Models__Aus_Races__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-race-structure/)
+- [The Racing API App__Models__Aus_Races__ Runner Odds Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-runner-odds-structure/)
+- [The Racing API App__Models__Aus_Races__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__aus_races__-runner-structure/)
+- [The Racing API App__Models__Courses__ Course Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__courses__-course-structure/)
+- [The Racing API App__Models__Dams__ Class Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__dams__-class-structure/)
+- [The Racing API App__Models__Dams__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__dams__-distance-structure/)
+- [The Racing API App__Models__Damsires__ Class Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__damsires__-class-structure/)
+- [The Racing API App__Models__Damsires__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__damsires__-distance-structure/)
+- [The Racing API App__Models__Jockeys__ Course Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-course-structure/)
+- [The Racing API App__Models__Jockeys__ Distance Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-distance-structure/)
+- [The Racing API App__Models__Jockeys__ Jockey Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-jockey-structure/)
+- [The Racing API App__Models__Jockeys__ Owner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-owner-structure/)
+- [The Racing API App__Models__Jockeys__ Trainer Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__jockeys__-trainer-structure/)
+- [The Racing API App__Models__Na_Entries__ Jockey Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-jockey-structure/)
+- [The Racing API App__Models__Na_Entries__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-race-structure/)
+- [The Racing API App__Models__Na_Entries__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-runner-structure/)
+- [The Racing API App__Models__Na_Entries__ Trainer Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-trainer-structure/)
+- [The Racing API App__Models__Na_Entries__ Weather Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_entries__-weather-structure/)
+- [The Racing API App__Models__Na_Meets__ Meet Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_meets__-meet-structure/)
+- [The Racing API App__Models__Na_Meets__ Meets Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_meets__-meets-structure/)
+- [The Racing API App__Models__Na_Results__ Race Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-race-structure/)
+- [The Racing API App__Models__Na_Results__ Runner Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-runner-structure/)
+- [The Racing API App__Models__Na_Results__ Weather Structure](https://apis.io/json-structure/the-racing-api/the-racing-api-app__models__na_results__-weather-structure/)
 - …and 97 more published on APIs.io
 
 #### JSON-LD (1)
@@ -183,31 +183,31 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [The Racing Api App__Models__Aus_Meets__ Meet Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_meets__-meet-example/)
-- [The Racing Api App__Models__Aus_Meets__ Meets Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_meets__-meets-example/)
-- [The Racing Api App__Models__Aus_Races__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-race-example/)
-- [The Racing Api App__Models__Aus_Races__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-runner-example/)
-- [The Racing Api App__Models__Aus_Races__ Runner Odds Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-runner-odds-example/)
-- [The Racing Api App__Models__Courses__ Course Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__courses__-course-example/)
-- [The Racing Api App__Models__Dams__ Class Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__dams__-class-example/)
-- [The Racing Api App__Models__Dams__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__dams__-distance-example/)
-- [The Racing Api App__Models__Damsires__ Class Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__damsires__-class-example/)
-- [The Racing Api App__Models__Damsires__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__damsires__-distance-example/)
-- [The Racing Api App__Models__Jockeys__ Course Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-course-example/)
-- [The Racing Api App__Models__Jockeys__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-distance-example/)
-- [The Racing Api App__Models__Jockeys__ Jockey Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-jockey-example/)
-- [The Racing Api App__Models__Jockeys__ Owner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-owner-example/)
-- [The Racing Api App__Models__Jockeys__ Trainer Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-trainer-example/)
-- [The Racing Api App__Models__Na_Entries__ Jockey Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-jockey-example/)
-- [The Racing Api App__Models__Na_Entries__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-race-example/)
-- [The Racing Api App__Models__Na_Entries__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-runner-example/)
-- [The Racing Api App__Models__Na_Entries__ Trainer Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-trainer-example/)
-- [The Racing Api App__Models__Na_Entries__ Weather Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-weather-example/)
-- [The Racing Api App__Models__Na_Meets__ Meet Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_meets__-meet-example/)
-- [The Racing Api App__Models__Na_Meets__ Meets Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_meets__-meets-example/)
-- [The Racing Api App__Models__Na_Results__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-race-example/)
-- [The Racing Api App__Models__Na_Results__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-runner-example/)
-- [The Racing Api App__Models__Na_Results__ Weather Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-weather-example/)
+- [The Racing API App__Models__Aus_Meets__ Meet Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_meets__-meet-example/)
+- [The Racing API App__Models__Aus_Meets__ Meets Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_meets__-meets-example/)
+- [The Racing API App__Models__Aus_Races__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-race-example/)
+- [The Racing API App__Models__Aus_Races__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-runner-example/)
+- [The Racing API App__Models__Aus_Races__ Runner Odds Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__aus_races__-runner-odds-example/)
+- [The Racing API App__Models__Courses__ Course Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__courses__-course-example/)
+- [The Racing API App__Models__Dams__ Class Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__dams__-class-example/)
+- [The Racing API App__Models__Dams__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__dams__-distance-example/)
+- [The Racing API App__Models__Damsires__ Class Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__damsires__-class-example/)
+- [The Racing API App__Models__Damsires__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__damsires__-distance-example/)
+- [The Racing API App__Models__Jockeys__ Course Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-course-example/)
+- [The Racing API App__Models__Jockeys__ Distance Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-distance-example/)
+- [The Racing API App__Models__Jockeys__ Jockey Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-jockey-example/)
+- [The Racing API App__Models__Jockeys__ Owner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-owner-example/)
+- [The Racing API App__Models__Jockeys__ Trainer Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__jockeys__-trainer-example/)
+- [The Racing API App__Models__Na_Entries__ Jockey Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-jockey-example/)
+- [The Racing API App__Models__Na_Entries__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-race-example/)
+- [The Racing API App__Models__Na_Entries__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-runner-example/)
+- [The Racing API App__Models__Na_Entries__ Trainer Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-trainer-example/)
+- [The Racing API App__Models__Na_Entries__ Weather Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_entries__-weather-example/)
+- [The Racing API App__Models__Na_Meets__ Meet Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_meets__-meet-example/)
+- [The Racing API App__Models__Na_Meets__ Meets Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_meets__-meets-example/)
+- [The Racing API App__Models__Na_Results__ Race Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-race-example/)
+- [The Racing API App__Models__Na_Results__ Runner Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-runner-example/)
+- [The Racing API App__Models__Na_Results__ Weather Example](https://apis.io/examples/the-racing-api/the-racing-api-app__models__na_results__-weather-example/)
 - …and 97 more published on APIs.io
 
 #### Collections (18)
@@ -233,37 +233,38 @@ Postman and Open Collection request collections.
 - [The Racing Australia Standard Plan API](https://apis.io/collections/the-racing-api/open-the-racing-api-standard-plan-api/)
 - [The Racing Australia Trainers API](https://apis.io/collections/the-racing-api/open-the-racing-api-trainers-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [The Racing API — jsonschema rules](https://apis.io/rules/the-racing-api/the-racing-api-jsonschema-spectral-rules/)
+- [The Racing API API Rules](https://apis.io/rules/the-racing-api/the-racing-api-rules/)
 - [The Racing API API Rules](https://apis.io/rules/the-racing-api/the-racing-api-spectral-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [The Racing Api Authentication](https://apis.io/security/the-racing-api/the-racing-api-authentication/)
-- [The Racing Api Domain Security](https://apis.io/security/the-racing-api/the-racing-api-domain-security/)
+- [The Racing API Authentication](https://apis.io/security/the-racing-api/the-racing-api-authentication/)
+- [The Racing API Domain Security](https://apis.io/security/the-racing-api/the-racing-api-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [The Racing Api Plans Pricing](https://apis.io/plans/the-racing-api/the-racing-api-plans-pricing/)
+- [The Racing API Plans Pricing](https://apis.io/plans/the-racing-api/the-racing-api-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [The Racing Api Rate Limits](https://apis.io/rate-limits/the-racing-api/the-racing-api-rate-limits/)
+- [The Racing API Rate Limits](https://apis.io/rate-limits/the-racing-api/the-racing-api-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [The Racing Api Finops](https://apis.io/finops/the-racing-api/the-racing-api-finops/)
+- [The Racing API Finops](https://apis.io/finops/the-racing-api/the-racing-api-finops/)
 
 ## Where to find this API
 
@@ -273,22 +274,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://api.theracingapi.com/documentation)
 - [Pricing](https://www.theracingapi.com/)
 - [Terms of service](https://www.theracingapi.com/)
+- [Privacy policy](https://www.theracingapi.com/privacy-policy)
 - [GitHub](https://github.com/theracingapi)
 
 ## API Evangelist rating
 
-**Kin Score 40.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 64.4 |
+| Discoverability | 75.0 |
+| Contract quality | 76.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 39.5 |
+| Access clarity | 36.2 |
 
-**Agent readiness 43.4** — agent-native
+**Agent readiness 42.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -298,8 +300,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | verified |
-| OpenAPI Examples | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -313,8 +315,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/the-racing-api/](https://apis.io/providers/the-racing-api/).
 
